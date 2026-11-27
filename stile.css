@@ -1,0 +1,49 @@
+:root {
+   --dark: #19191b
+   --asas: #190121
+}
+
+.header{
+   padding-top: 30px;
+   padding-bottom: 30px;
+}
+body{
+   font-family: "DM Sans", sans-serif;
+}
+H1{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+ }
+ h2{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+ }
+ p{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+ }
+ H3{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+ }
+ .header_nav{
+   display: flex;
+   justify-content: space-between;
+ }
+ .header_list{
+   display: flex;
+   list-style: none;
+   gap: 49px;
+ }
+.header_list-link{
+   font-weight: 700;
+   font-size: 15px;
+   letter-spacing: -0.47;
+   color: var(--asas);
+   transition: 0.4s;
+}
+ 
+.header_list-link.active {
+   color: var(--dark);
+   border-bottom: 2px ridge;
+
+}
+.header_list-link:hover{
+   color: var(--dark);
+}
