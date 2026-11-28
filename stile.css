@@ -3,6 +3,15 @@
    --asas: #190121
 }
 
+body {
+    background-image: url("https://shared.akamai.steamstatic.com/community_assets/images/items/788100/13eb6b0e701b5a7066339816ffc7534e1f38fae7.jpg");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
 .header{
    padding-top: 30px;
    padding-bottom: 30px;
@@ -46,4 +55,8 @@ H1{
 }
 .header_list-link:hover{
    color: var(--dark);
+}
+
+address {
+   font-family: Georgia, 'Times New Roman', Times, serif;
 }
